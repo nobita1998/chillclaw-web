@@ -3,39 +3,39 @@
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 65346
+      "count": 7369
     },
     {
       "key": "yesterday",
-      "count": 67053
+      "count": 67709
     },
     {
       "key": "before_yesterday",
-      "count": 58603
+      "count": 67053
     }
   ],
-  "last_rollover_date": "2026-11-29",
+  "last_rollover_date": "2026-11-30",
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "846188326.43311",
-      "trades": 9828344,
-      "avgBuyAmount": "86.1"
+      "buyQuoteVolume": "94730964.252645",
+      "trades": 1116652,
+      "avgBuyAmount": "84.83"
+    },
+    {
+      "symbol": "FIGHT",
+      "buyQuoteVolume": "2818864.1567922",
+      "trades": 52333,
+      "avgBuyAmount": "53.86"
     },
     {
       "symbol": "QQQB",
-      "buyQuoteVolume": "3769913.4443524",
-      "trades": 29612,
-      "avgBuyAmount": "127.31"
-    },
-    {
-      "symbol": "quq",
-      "buyQuoteVolume": "1224.53232542",
-      "trades": 61,
-      "avgBuyAmount": "20.07"
+      "buyQuoteVolume": "354960.08171559",
+      "trades": 2728,
+      "avgBuyAmount": "130.12"
     }
   ],
-  "bnb_price_usd": 557.24,
-  "bnb_price_ts": 1795984822,
+  "bnb_price_usd": 553.8,
+  "bnb_price_ts": 1796004923,
   "bnb_price_source": "coingecko"
 }
