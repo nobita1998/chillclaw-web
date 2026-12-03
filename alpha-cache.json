@@ -1,41 +1,107 @@
 {
-  "airdrops": [],
+  "airdrops": [
+    {
+      "date": "2026-12-03",
+      "time": "18:00",
+      "points": "250",
+      "type": "grab",
+      "phase": 1,
+      "language": "en",
+      "status": "announced",
+      "box": true,
+      "created_timestamp": 1796289565,
+      "updated_timestamp": 1796293151,
+      "system_timestamp": 1796293151,
+      "completed": true,
+      "completion_source": "telegram_airdrop_ended_reminder",
+      "completion_received_at": "2026-12-03 18:00:23",
+      "claim_ended_at": "2026-12-03 18:00:20",
+      "confirm_source": "manual_official_announcement",
+      "confirmed_at": "2026-12-03 18:11:11",
+      "token": "AIA",
+      "name": "DeAgentAI",
+      "amount": "466",
+      "quota_common_per_share": "466",
+      "quota_rare_per_share": "583",
+      "quota_epic_per_share": "1666",
+      "contract_address": "0x53ec33cd4fa46b9eced9ca3f6db626c5ffcd55cc",
+      "chain_id": "56",
+      "has_homonym": false,
+      "spot_listed": false,
+      "futures_listed": false,
+      "total_amount": "2500127"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "18:00",
+      "points": "250",
+      "type": "grab",
+      "phase": 1,
+      "language": "en",
+      "status": "announced",
+      "box": true,
+      "created_timestamp": 1796289565,
+      "updated_timestamp": 1796294104,
+      "system_timestamp": 1796294104,
+      "completed": true,
+      "completion_source": "telegram_airdrop_ended_reminder",
+      "completion_received_at": "2026-12-03 18:00:23",
+      "claim_ended_at": "2026-12-03 18:00:20",
+      "confirm_source": "manual_official_announcement",
+      "confirmed_at": "2026-12-03 18:11:11",
+      "token": "PHAROS",
+      "name": "Pharos",
+      "amount": "44",
+      "quota_common_per_share": "44",
+      "quota_rare_per_share": "55",
+      "quota_epic_per_share": "158",
+      "contract_address": "0x8b7dde054be9d180c1be7fae0874697374a49832",
+      "chain_id": "8453",
+      "has_homonym": false,
+      "spot_listed": false,
+      "futures_listed": true,
+      "total_amount": "238065",
+      "quota_total_amount": "238065",
+      "quota_amount_source": "46db_transfer_monitor",
+      "quota_tx_hash": "0x46db8bb9781e86cc61e05232158a5a486c8b5edc85fe3d97b60e9a188981bd2d"
+    }
+  ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 50909
+      "count": 54621
     },
     {
       "key": "yesterday",
-      "count": 66897
+      "count": 68572
     },
     {
       "key": "before_yesterday",
-      "count": 68204
+      "count": 66897
     }
   ],
-  "last_rollover_date": "2026-12-02",
+  "last_rollover_date": "2026-12-03",
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "657467759.82365",
-      "trades": 7168400,
-      "avgBuyAmount": "91.72"
+      "buyQuoteVolume": "706530196.61018",
+      "trades": 8536832,
+      "avgBuyAmount": "82.76"
     },
     {
       "symbol": "FIGHT",
-      "buyQuoteVolume": "4847572.5485919",
-      "trades": 131816,
-      "avgBuyAmount": "36.78"
+      "buyQuoteVolume": "3390207.5282547",
+      "trades": 58479,
+      "avgBuyAmount": "57.97"
     },
     {
-      "symbol": "quq",
-      "buyQuoteVolume": "375.1301355",
-      "trades": 26,
-      "avgBuyAmount": "14.43"
+      "symbol": "STBL",
+      "buyQuoteVolume": "5602.28072173",
+      "trades": 240,
+      "avgBuyAmount": "23.34"
     }
   ],
-  "bnb_price_usd": 561.4,
-  "bnb_price_ts": 1796220628,
+  "bnb_price_usd": 525.26,
+  "bnb_price_ts": 1796316022,
   "bnb_price_source": "coingecko"
 }
