@@ -64,44 +64,61 @@
       "quota_total_amount": "238065",
       "quota_amount_source": "46db_transfer_monitor",
       "quota_tx_hash": "0x46db8bb9781e86cc61e05232158a5a486c8b5edc85fe3d97b60e9a188981bd2d"
+    },
+    {
+      "token": "",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "points": "250",
+      "type": "grab",
+      "phase": 1,
+      "language": "zh",
+      "status": "announced",
+      "box": true,
+      "futures_listed": false,
+      "system_timestamp": 1796373908,
+      "created_timestamp": 1796370405,
+      "updated_timestamp": 1796373908,
+      "amount": "",
+      "name": ""
     }
   ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 54621
+      "count": 25565
     },
     {
       "key": "yesterday",
-      "count": 68572
+      "count": 63044
     },
     {
       "key": "before_yesterday",
-      "count": 66897
+      "count": 68572
     }
   ],
-  "last_rollover_date": "2026-12-03",
+  "last_rollover_date": "2026-12-04",
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "706530196.61018",
-      "trades": 8536832,
-      "avgBuyAmount": "82.76"
+      "buyQuoteVolume": "328789517.2236",
+      "trades": 4427576,
+      "avgBuyAmount": "74.26"
+    },
+    {
+      "symbol": "EVAA",
+      "buyQuoteVolume": "6188279.1228914",
+      "trades": 82033,
+      "avgBuyAmount": "75.44"
     },
     {
       "symbol": "FIGHT",
-      "buyQuoteVolume": "3390207.5282547",
-      "trades": 58479,
-      "avgBuyAmount": "57.97"
-    },
-    {
-      "symbol": "STBL",
-      "buyQuoteVolume": "5602.28072173",
-      "trades": 240,
-      "avgBuyAmount": "23.34"
+      "buyQuoteVolume": "1526959.1775312",
+      "trades": 29747,
+      "avgBuyAmount": "51.33"
     }
   ],
-  "bnb_price_usd": 525.26,
-  "bnb_price_ts": 1796316022,
+  "bnb_price_usd": 499.71,
+  "bnb_price_ts": 1796374823,
   "bnb_price_source": "coingecko"
 }
