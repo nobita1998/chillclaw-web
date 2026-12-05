@@ -1,152 +1,9 @@
 {
-  "airdrops": [
-    {
-      "id": "warning_6b128bfad7e4c1.67071865",
-      "token": "TAKE",
-      "name": "OVERTAKE",
-      "date": "2026-12-04",
-      "time": "18:00",
-      "type": "grab",
-      "phase": 1,
-      "status": "announced",
-      "timestamp": 1796377594,
-      "points": "250",
-      "amount": "466",
-      "total_amount": "2499544",
-      "contract_address": "0xe747e54783ba3f77a8e5251a3cba19ebe9c0e197",
-      "chain_id": "56",
-      "has_homonym": false,
-      "box": true,
-      "source": "transfer_monitor_d976_box",
-      "tx_hash": "0x82c6af271e49fe41ff7e1ae2d95ffbc04a2de6ff1d38098a963eab9fc1ef638a",
-      "tx_time": "2026-12-04 17:45:42",
-      "d976_tx_hash": "0x3fc9ee117261a79cc99aa933c4d350537d02203f3f1ad7bcb8097a8c94056de5",
-      "d976_tx_time": "2026-12-04 17:45:43",
-      "quota_amount_source": "46db_rounded_box_token",
-      "quota_inference_engine": "rounded-box-token-v1",
-      "quota_event_id": "mystery_box_6b12882b0b00e1.83892166",
-      "quota_reward_index": 2,
-      "quota_selected_group": {
-        "reward_index": 2,
-        "common_shares": 4300,
-        "rare_shares": 648,
-        "epic_shares": 75,
-        "inferred_fields": [],
-        "approximate_fields": [
-          "common_shares"
-        ],
-        "rounding_tolerance": {
-          "common_shares": 50
-        }
-      },
-      "quota_common_range": {
-        "min": 466,
-        "max": 466
-      },
-      "quota_total_amount": "2499544",
-      "quota_tx_hash": "0x82c6af271e49fe41ff7e1ae2d95ffbc04a2de6ff1d38098a963eab9fc1ef638a",
-      "quota_tx_timestamp": 1796377542,
-      "quota_unit_price_usd": 0.05490671862237886,
-      "quota_unit_price_source": "1inch_46db_transfer_monitor",
-      "quota_common_value_usd": 25.586530878028547,
-      "quota_auto_confirm_target_usd": 30,
-      "quota_auto_confirm_range_min_usd": 22,
-      "quota_auto_confirm_range_max_usd": 38,
-      "quota_auto_confirm_value_matched": true,
-      "quota_auto_confirm_evaluated_at": "2026-12-04 17:47:33",
-      "paired_transfer": true,
-      "paired_from": "0xb5893a55965a4a01c239f852d93ac47942415231",
-      "paired_tx_hash": "0x82c6af271e49fe41ff7e1ae2d95ffbc04a2de6ff1d38098a963eab9fc1ef638a",
-      "paired_time_diff": 1,
-      "paired_lookup_source": "primary_lookup",
-      "system_timestamp": 1796378435,
-      "completed": true,
-      "confirmed_at": "2026-12-04 17:47:33",
-      "confirm_source": "46db_rounded_box_token",
-      "confirm_evidence": "box",
-      "created_timestamp": 1796377653,
-      "updated_timestamp": 1796378435,
-      "language": "zh",
-      "completion_source": "telegram_claim_progress_edit",
-      "completion_received_at": "2026-12-04 18:00:35",
-      "claim_ended_at": "2026-12-04 18:00:35"
-    },
-    {
-      "id": "warning_6b128bfc8968c4.68195967",
-      "token": "ELSA",
-      "name": "HeyElsa",
-      "date": "2026-12-04",
-      "time": "18:00",
-      "type": "grab",
-      "phase": 1,
-      "status": "announced",
-      "timestamp": 1796377596,
-      "points": "250",
-      "amount": "350",
-      "total_amount": "1874054",
-      "contract_address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "chain_id": "8453",
-      "has_homonym": false,
-      "box": true,
-      "source": "transfer_monitor_d976_box",
-      "tx_hash": "0x2cfb40bee2014413d438efd0e74aa8a524c2c6461710e875ebe44eeeeffaa03a",
-      "tx_time": "2026-12-04 17:45:35",
-      "d976_tx_hash": "0x230e1255d39e84512fad61bc7fa5eb357b9d1840f2730fdf39714659126628d9",
-      "d976_tx_time": "2026-12-04 17:45:39",
-      "quota_amount_source": "46db_rounded_box_token",
-      "quota_inference_engine": "rounded-box-token-v1",
-      "quota_event_id": "mystery_box_6b12882b0b00e1.83892166",
-      "quota_reward_index": 1,
-      "quota_selected_group": {
-        "reward_index": 1,
-        "common_shares": 4300,
-        "rare_shares": 642,
-        "epic_shares": 75,
-        "inferred_fields": [],
-        "approximate_fields": [
-          "common_shares"
-        ],
-        "rounding_tolerance": {
-          "common_shares": 50
-        }
-      },
-      "quota_common_range": {
-        "min": 350,
-        "max": 350
-      },
-      "quota_total_amount": "1874054",
-      "quota_tx_hash": "0x2cfb40bee2014413d438efd0e74aa8a524c2c6461710e875ebe44eeeeffaa03a",
-      "quota_tx_timestamp": 1796377535,
-      "quota_unit_price_usd": 0.0799604280346244,
-      "quota_unit_price_source": "1inch_46db_transfer_monitor",
-      "quota_common_value_usd": 27.98614981211854,
-      "quota_auto_confirm_target_usd": 30,
-      "quota_auto_confirm_range_min_usd": 22,
-      "quota_auto_confirm_range_max_usd": 38,
-      "quota_auto_confirm_value_matched": true,
-      "quota_auto_confirm_evaluated_at": "2026-12-04 17:47:40",
-      "paired_transfer": true,
-      "paired_from": "0xa9afe1138501db0f3836601b4053b91b0e2e3a83",
-      "paired_tx_hash": "0x2cfb40bee2014413d438efd0e74aa8a524c2c6461710e875ebe44eeeeffaa03a",
-      "paired_time_diff": 4,
-      "paired_lookup_source": "primary_lookup",
-      "system_timestamp": 1796378435,
-      "completed": true,
-      "confirmed_at": "2026-12-04 17:47:40",
-      "confirm_source": "46db_rounded_box_token",
-      "confirm_evidence": "box",
-      "created_timestamp": 1796377660,
-      "updated_timestamp": 1796378435,
-      "language": "zh",
-      "completion_source": "telegram_claim_progress_edit",
-      "completion_received_at": "2026-12-04 18:00:35",
-      "claim_ended_at": "2026-12-04 18:00:35"
-    }
-  ],
+  "airdrops": [],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 23014
+      "count": 49332
     },
     {
       "key": "yesterday",
@@ -161,24 +18,24 @@
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "292754510.63988",
-      "trades": 3874824,
-      "avgBuyAmount": "75.55"
-    },
-    {
-      "symbol": "EVAA",
-      "buyQuoteVolume": "11556152.068872",
-      "trades": 204050,
-      "avgBuyAmount": "56.63"
+      "buyQuoteVolume": "636393045.3545",
+      "trades": 8501168,
+      "avgBuyAmount": "74.86"
     },
     {
       "symbol": "RAVE",
-      "buyQuoteVolume": "132652.12383842",
-      "trades": 1703,
-      "avgBuyAmount": "77.89"
+      "buyQuoteVolume": "264051.69435357",
+      "trades": 3510,
+      "avgBuyAmount": "75.23"
+    },
+    {
+      "symbol": "AIA",
+      "buyQuoteVolume": "61901.67787851",
+      "trades": 988,
+      "avgBuyAmount": "62.65"
     }
   ],
-  "bnb_price_usd": 444.75,
-  "bnb_price_ts": 1796462122,
+  "bnb_price_usd": 432.92,
+  "bnb_price_ts": 1796494223,
   "bnb_price_source": "coingecko"
 }
