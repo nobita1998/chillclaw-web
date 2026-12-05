@@ -11,7 +11,7 @@
       "status": "announced",
       "timestamp": 1796377594,
       "points": "250",
-      "amount": "472/547/1678",
+      "amount": "466",
       "total_amount": "2499544",
       "contract_address": "0xe747e54783ba3f77a8e5251a3cba19ebe9c0e197",
       "chain_id": "56",
@@ -82,7 +82,7 @@
       "status": "announced",
       "timestamp": 1796377596,
       "points": "250",
-      "amount": "353/413/1251",
+      "amount": "350",
       "total_amount": "1874054",
       "contract_address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
       "chain_id": "8453",
@@ -146,7 +146,7 @@
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 1132
+      "count": 23014
     },
     {
       "key": "yesterday",
@@ -161,24 +161,24 @@
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "14264292.024321",
-      "trades": 326764,
-      "avgBuyAmount": "43.65"
+      "buyQuoteVolume": "292754510.63988",
+      "trades": 3874824,
+      "avgBuyAmount": "75.55"
     },
     {
       "symbol": "EVAA",
-      "buyQuoteVolume": "1284856.5892431",
-      "trades": 23745,
-      "avgBuyAmount": "54.11"
+      "buyQuoteVolume": "11556152.068872",
+      "trades": 204050,
+      "avgBuyAmount": "56.63"
     },
     {
       "symbol": "RAVE",
-      "buyQuoteVolume": "27750.35130369",
-      "trades": 266,
-      "avgBuyAmount": "104.32"
+      "buyQuoteVolume": "132652.12383842",
+      "trades": 1703,
+      "avgBuyAmount": "77.89"
     }
   ],
-  "bnb_price_usd": 424.03,
-  "bnb_price_ts": 1796432722,
+  "bnb_price_usd": 444.75,
+  "bnb_price_ts": 1796462122,
   "bnb_price_source": "coingecko"
 }
