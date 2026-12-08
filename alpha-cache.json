@@ -1,9 +1,30 @@
 {
-  "airdrops": [],
+  "airdrops": [
+    {
+      "token": "STRN",
+      "name": "Saturn",
+      "date": "2026-12-09",
+      "time": "",
+      "points": "",
+      "phase": 1,
+      "language": "zh",
+      "status": "announced",
+      "utc": "",
+      "box": false,
+      "futures_listed": false,
+      "amount": "",
+      "type": "",
+      "created_timestamp": 1796706022,
+      "updated_timestamp": 1796714546,
+      "system_timestamp": 1796714546,
+      "contract_address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+      "chain_id": "56"
+    }
+  ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 10097
+      "count": 48078
     },
     {
       "key": "yesterday",
@@ -18,24 +39,24 @@
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "130394125.48467",
-      "trades": 1901281,
-      "avgBuyAmount": "68.58"
-    },
-    {
-      "symbol": "POWER",
-      "buyQuoteVolume": "1320150.0609527",
-      "trades": 23136,
-      "avgBuyAmount": "57.06"
+      "buyQuoteVolume": "622500560.58441",
+      "trades": 8155931,
+      "avgBuyAmount": "76.32"
     },
     {
       "symbol": "TAKE",
-      "buyQuoteVolume": "75201.3630037",
-      "trades": 1003,
-      "avgBuyAmount": "74.98"
+      "buyQuoteVolume": "401286.20104381",
+      "trades": 4834,
+      "avgBuyAmount": "83.01"
+    },
+    {
+      "symbol": "RAVE",
+      "buyQuoteVolume": "85473.70371704",
+      "trades": 1083,
+      "avgBuyAmount": "78.92"
     }
   ],
-  "bnb_price_usd": 449.65,
-  "bnb_price_ts": 1796701823,
+  "bnb_price_usd": 441.69,
+  "bnb_price_ts": 1796741723,
   "bnb_price_source": "coingecko"
 }
