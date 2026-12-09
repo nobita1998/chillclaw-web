@@ -4,7 +4,7 @@
       "token": "STRN",
       "name": "Saturn",
       "date": "2026-12-09",
-      "time": "",
+      "time": "19:00",
       "points": "",
       "phase": 1,
       "language": "zh",
@@ -24,39 +24,39 @@
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 48078
+      "count": 1755
     },
     {
       "key": "yesterday",
-      "count": 53535
+      "count": 60469
     },
     {
       "key": "before_yesterday",
-      "count": 54527
+      "count": 53535
     }
   ],
-  "last_rollover_date": "2026-12-08",
+  "last_rollover_date": "2026-12-09",
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "622500560.58441",
-      "trades": 8155931,
-      "avgBuyAmount": "76.32"
+      "buyQuoteVolume": "22693593.337698",
+      "trades": 488153,
+      "avgBuyAmount": "46.49"
+    },
+    {
+      "symbol": "ZEST",
+      "buyQuoteVolume": "9656.97842635",
+      "trades": 97,
+      "avgBuyAmount": "99.56"
     },
     {
       "symbol": "TAKE",
-      "buyQuoteVolume": "401286.20104381",
-      "trades": 4834,
-      "avgBuyAmount": "83.01"
-    },
-    {
-      "symbol": "RAVE",
-      "buyQuoteVolume": "85473.70371704",
-      "trades": 1083,
-      "avgBuyAmount": "78.92"
+      "buyQuoteVolume": "1244.88533297",
+      "trades": 22,
+      "avgBuyAmount": "56.59"
     }
   ],
-  "bnb_price_usd": 441.69,
-  "bnb_price_ts": 1796741723,
+  "bnb_price_usd": 446.9,
+  "bnb_price_ts": 1796778023,
   "bnb_price_source": "coingecko"
 }
