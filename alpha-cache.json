@@ -5,26 +5,31 @@
       "name": "Saturn",
       "date": "2026-12-09",
       "time": "19:00",
-      "points": "",
+      "points": "240",
       "phase": 1,
       "language": "zh",
       "status": "announced",
       "utc": "",
       "box": false,
       "futures_listed": false,
-      "amount": "",
-      "type": "",
+      "amount": "200",
+      "type": "grab",
       "created_timestamp": 1796706022,
-      "updated_timestamp": 1796714546,
-      "system_timestamp": 1796714546,
+      "updated_timestamp": 1796816607,
+      "system_timestamp": 1796816607,
       "contract_address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
-      "chain_id": "56"
+      "chain_id": "56",
+      "total_amount": "5000000",
+      "completed": true,
+      "completion_source": "telegram_airdrop_ended_reminder",
+      "completion_received_at": "2026-12-09 19:00:30",
+      "claim_ended_at": "2026-12-09 19:00:25"
     }
   ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 1755
+      "count": 38998
     },
     {
       "key": "yesterday",
@@ -39,24 +44,24 @@
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "22693593.337698",
-      "trades": 488153,
-      "avgBuyAmount": "46.49"
+      "buyQuoteVolume": "504895473.23006",
+      "trades": 6877373,
+      "avgBuyAmount": "73.41"
     },
     {
       "symbol": "ZEST",
-      "buyQuoteVolume": "9656.97842635",
-      "trades": 97,
-      "avgBuyAmount": "99.56"
+      "buyQuoteVolume": "256773.28448917",
+      "trades": 2452,
+      "avgBuyAmount": "104.72"
     },
     {
       "symbol": "TAKE",
-      "buyQuoteVolume": "1244.88533297",
-      "trades": 22,
-      "avgBuyAmount": "56.59"
+      "buyQuoteVolume": "88925.82069806",
+      "trades": 1019,
+      "avgBuyAmount": "87.27"
     }
   ],
-  "bnb_price_usd": 446.9,
-  "bnb_price_ts": 1796778023,
+  "bnb_price_usd": 457.29,
+  "bnb_price_ts": 1796820923,
   "bnb_price_source": "coingecko"
 }
