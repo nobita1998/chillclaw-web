@@ -1,41 +1,59 @@
 {
-  "airdrops": [],
+  "airdrops": [
+    {
+      "token": "",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "points": "245",
+      "type": "grab",
+      "phase": 1,
+      "language": "en",
+      "status": "announced",
+      "box": false,
+      "futures_listed": false,
+      "amount": "",
+      "name": "",
+      "created_timestamp": 1796976041,
+      "updated_timestamp": 1796981409,
+      "system_timestamp": 1796981409
+    }
+  ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 56024
+      "count": 27696
     },
     {
       "key": "yesterday",
-      "count": 57368
+      "count": 59888
     },
     {
       "key": "before_yesterday",
-      "count": 60469
+      "count": 57368
     }
   ],
-  "last_rollover_date": "2026-12-10",
+  "last_rollover_date": "2026-12-11",
   "top3_tokens": [
     {
       "symbol": "B2",
-      "buyQuoteVolume": "682650887.65163",
-      "trades": 9638673,
-      "avgBuyAmount": "70.82"
+      "buyQuoteVolume": "356148287.72322",
+      "trades": 5077204,
+      "avgBuyAmount": "70.15"
     },
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "42889267.428671",
-      "trades": 1505065,
-      "avgBuyAmount": "28.5"
+      "buyQuoteVolume": "2615690.1378089",
+      "trades": 294682,
+      "avgBuyAmount": "8.88"
     },
     {
-      "symbol": "ZEST",
-      "buyQuoteVolume": "60333.85075604",
-      "trades": 736,
-      "avgBuyAmount": "81.98"
+      "symbol": "quq",
+      "buyQuoteVolume": "349.29321495",
+      "trades": 75,
+      "avgBuyAmount": "4.66"
     }
   ],
-  "bnb_price_usd": 443.41,
-  "bnb_price_ts": 1796928923,
+  "bnb_price_usd": 439.6,
+  "bnb_price_ts": 1796981423,
   "bnb_price_source": "coingecko"
 }
