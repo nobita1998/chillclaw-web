@@ -1,9 +1,27 @@
 {
-  "airdrops": [],
+  "airdrops": [
+    {
+      "token": "",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "points": "241",
+      "type": "grab",
+      "phase": 1,
+      "language": "en",
+      "status": "ongoing",
+      "box": false,
+      "futures_listed": false,
+      "system_timestamp": 1797497137,
+      "created_timestamp": 1797494584,
+      "updated_timestamp": 1797497137,
+      "amount": "",
+      "name": ""
+    }
+  ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 5667
+      "count": 24178
     },
     {
       "key": "yesterday",
@@ -18,24 +36,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "73376248.855822",
-      "trades": 1277952,
-      "avgBuyAmount": "57.42"
+      "buyQuoteVolume": "313244578.14903",
+      "trades": 4860044,
+      "avgBuyAmount": "64.45"
     },
     {
       "symbol": "AIA",
-      "buyQuoteVolume": "5263.1850337",
-      "trades": 111,
-      "avgBuyAmount": "47.42"
+      "buyQuoteVolume": "14639.64557316",
+      "trades": 310,
+      "avgBuyAmount": "47.22"
     },
     {
       "symbol": "ARIA",
-      "buyQuoteVolume": "3070.65221922",
-      "trades": 82,
-      "avgBuyAmount": "37.45"
+      "buyQuoteVolume": "6928.69301921",
+      "trades": 182,
+      "avgBuyAmount": "38.07"
     }
   ],
-  "bnb_price_usd": 433.58,
-  "bnb_price_ts": 1797474622,
+  "bnb_price_usd": 433.55,
+  "bnb_price_ts": 1797497722,
   "bnb_price_source": "coingecko"
 }
