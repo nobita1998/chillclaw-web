@@ -1,72 +1,50 @@
 {
   "airdrops": [
     {
-      "id": "warning_6b23b06650bf02.84624099",
-      "token": "GWEI",
-      "name": "GWEI",
-      "date": "2026-12-17",
+      "id": "warning_6b25011def2f08.30704213",
+      "token": "O",
+      "name": "O",
+      "date": "2026-12-18",
       "time": "18:00",
       "type": "grab",
       "phase": 1,
       "status": "announced",
-      "timestamp": 1797501030,
-      "points": "241",
-      "amount": "3100",
-      "total_amount": "34999000",
-      "contract_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+      "timestamp": 1797587229,
+      "points": "240",
+      "amount": "35",
+      "total_amount": "312480",
+      "contract_address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
       "chain_id": "56",
       "has_homonym": false,
       "box": false,
-      "quota_event_id": "single_quota_6b23abb98f5705.62865500",
-      "quota_total_shares": "11300",
-      "quota_remainder": "2900",
+      "quota_event_id": "single_quota_6b24fd260b3411.81270705",
+      "quota_total_shares": "8900",
+      "quota_remainder": "980",
       "quota_inference_engine": "php-intdiv-v1",
       "quota_amount_source": "46db_total_div_telegram_quota",
-      "quota_inferred_at": "2026-12-17 17:50:30",
-      "quota_tx_hash": "0x600a8571dd2f35a28fd0a5a480a172a596ea86d1c3f9a8ca598463782fa4325a",
-      "quota_unit_price_usd": 0.0104,
+      "quota_inferred_at": "2026-12-18 17:47:09",
+      "quota_tx_hash": "0xf5a12e96bea99feceff3d972fd364c0e0bd4125bf77648d424154b0937b4afa2",
+      "quota_unit_price_usd": 0.7427,
       "quota_unit_price_source": "46db_transfer_monitor_push",
-      "quota_common_value_usd": 32.2088,
+      "quota_common_value_usd": 25.994500000000002,
       "quota_auto_confirm_value_matched": true,
-      "quota_auto_confirm_evaluated_at": "2026-12-17 17:50:30",
-      "system_timestamp": 1797501643,
+      "quota_auto_confirm_evaluated_at": "2026-12-18 17:47:09",
+      "system_timestamp": 1797588031,
       "completed": true,
-      "confirmed_at": "2026-12-17 17:50:30",
+      "confirmed_at": "2026-12-18 17:47:09",
       "confirm_source": "46db_total_div_telegram_quota_value_match",
-      "created_timestamp": 1797501030,
-      "updated_timestamp": 1797501643,
-      "upgraded_from_warning_at": "2026-12-17 18:00:43",
-      "total_quota": "11300",
-      "quota_type": "single",
-      "quota_source": "telegram_binance_velocity_cn",
-      "quota_received_at": "2026-12-17 17:30:33",
-      "quota_expires_at": "2026-12-17 18:30:00",
-      "completion_source": "telegram_airdrop_ended_reminder",
-      "completion_received_at": "2026-12-17 18:00:43",
-      "claim_ended_at": "2026-12-17 18:00:40"
-    },
-    {
-      "token": "",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "points": "240",
-      "type": "grab",
-      "phase": 1,
+      "updated_timestamp": 1797588031,
       "language": "en",
-      "status": "announced",
-      "box": false,
-      "futures_listed": false,
-      "amount": "",
-      "name": "",
-      "created_timestamp": 1797577336,
-      "updated_timestamp": 1797583508,
-      "system_timestamp": 1797583508
+      "created_timestamp": 1797587229,
+      "completion_source": "telegram_airdrop_ended_reminder",
+      "completion_received_at": "2026-12-18 18:00:31",
+      "claim_ended_at": "2026-12-18 18:00:17"
     }
   ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 22273
+      "count": 45193
     },
     {
       "key": "yesterday",
@@ -81,24 +59,18 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "288581984.01386",
-      "trades": 4962832,
-      "avgBuyAmount": "58.15"
+      "buyQuoteVolume": "585515905.48068",
+      "trades": 9141546,
+      "avgBuyAmount": "64.05"
     },
     {
       "symbol": "ARIA",
-      "buyQuoteVolume": "10495.43343207",
-      "trades": 249,
-      "avgBuyAmount": "42.15"
-    },
-    {
-      "symbol": "quq",
-      "buyQuoteVolume": "149.3269859",
-      "trades": 6,
-      "avgBuyAmount": "24.89"
+      "buyQuoteVolume": "27492.5958114",
+      "trades": 850,
+      "avgBuyAmount": "32.34"
     }
   ],
-  "bnb_price_usd": 432.26,
-  "bnb_price_ts": 1797583823,
+  "bnb_price_usd": 437.65,
+  "bnb_price_ts": 1797607522,
   "bnb_price_source": "coingecko"
 }
