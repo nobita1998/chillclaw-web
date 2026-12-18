@@ -44,12 +44,29 @@
       "completion_source": "telegram_airdrop_ended_reminder",
       "completion_received_at": "2026-12-17 18:00:43",
       "claim_ended_at": "2026-12-17 18:00:40"
+    },
+    {
+      "token": "",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "points": "240",
+      "type": "grab",
+      "phase": 1,
+      "language": "en",
+      "status": "announced",
+      "box": false,
+      "futures_listed": false,
+      "amount": "",
+      "name": "",
+      "created_timestamp": 1797577336,
+      "updated_timestamp": 1797583508,
+      "system_timestamp": 1797583508
     }
   ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 6401
+      "count": 22273
     },
     {
       "key": "yesterday",
@@ -64,18 +81,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "82925991.333031",
-      "trades": 1542653,
-      "avgBuyAmount": "53.76"
+      "buyQuoteVolume": "288581984.01386",
+      "trades": 4962832,
+      "avgBuyAmount": "58.15"
     },
     {
       "symbol": "ARIA",
-      "buyQuoteVolume": "1867.97458527",
-      "trades": 68,
-      "avgBuyAmount": "27.47"
+      "buyQuoteVolume": "10495.43343207",
+      "trades": 249,
+      "avgBuyAmount": "42.15"
+    },
+    {
+      "symbol": "quq",
+      "buyQuoteVolume": "149.3269859",
+      "trades": 6,
+      "avgBuyAmount": "24.89"
     }
   ],
-  "bnb_price_usd": 431.79,
-  "bnb_price_ts": 1797561922,
+  "bnb_price_usd": 432.26,
+  "bnb_price_ts": 1797583823,
   "bnb_price_source": "coingecko"
 }
