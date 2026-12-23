@@ -44,7 +44,7 @@
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 48842
+      "count": 51934
     },
     {
       "key": "yesterday",
@@ -59,24 +59,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "631999899.95883",
-      "trades": 8809619,
-      "avgBuyAmount": "71.74"
+      "buyQuoteVolume": "671904822.99239",
+      "trades": 10294229,
+      "avgBuyAmount": "65.27"
     },
     {
       "symbol": "O",
-      "buyQuoteVolume": "564020.80932965",
-      "trades": 14689,
-      "avgBuyAmount": "38.4"
+      "buyQuoteVolume": "642151.40754073",
+      "trades": 16850,
+      "avgBuyAmount": "38.11"
     },
     {
       "symbol": "GWEI",
-      "buyQuoteVolume": "171341.33845898",
-      "trades": 2688,
-      "avgBuyAmount": "63.74"
+      "buyQuoteVolume": "214727.1796529",
+      "trades": 3259,
+      "avgBuyAmount": "65.89"
     }
   ],
-  "bnb_price_usd": 449.14,
-  "bnb_price_ts": 1798047322,
+  "bnb_price_usd": 455.39,
+  "bnb_price_ts": 1798064123,
   "bnb_price_source": "coingecko"
 }
