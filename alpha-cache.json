@@ -1,50 +1,9 @@
 {
-  "airdrops": [
-    {
-      "id": "warning_6b2b998088dca5.24233888",
-      "token": "DGAI",
-      "name": "DGAI",
-      "date": "2026-12-23",
-      "time": "18:00",
-      "type": "grab",
-      "phase": 1,
-      "status": "announced",
-      "timestamp": 1798019456,
-      "points": "240",
-      "amount": "43",
-      "total_amount": "499961",
-      "contract_address": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-      "chain_id": "56",
-      "has_homonym": false,
-      "box": false,
-      "quota_event_id": "single_quota_6b2b94b9825807.46962808",
-      "quota_total_shares": "11600",
-      "quota_remainder": "1161",
-      "quota_inference_engine": "php-intdiv-v1",
-      "quota_amount_source": "official_announcement",
-      "quota_inferred_at": "2026-12-23 17:50:56",
-      "quota_tx_hash": "0xdf47fcf1a252371371ca11c37bb4daa2b45df8d0c855f0b3411557cb06c41df5",
-      "quota_unit_price_usd": 0.7966,
-      "quota_unit_price_source": "46db_transfer_monitor_push",
-      "quota_common_value_usd": 34.2538,
-      "quota_auto_confirm_value_matched": true,
-      "quota_auto_confirm_evaluated_at": "2026-12-23 17:50:56",
-      "system_timestamp": 1798020030,
-      "completed": true,
-      "confirmed_at": "2026-12-23 17:50:56",
-      "confirm_source": "46db_total_div_telegram_quota_value_match",
-      "created_timestamp": 1798019456,
-      "updated_timestamp": 1798020030,
-      "language": "zh",
-      "completion_source": "telegram_claim_progress_edit",
-      "completion_received_at": "2026-12-23 18:00:30",
-      "claim_ended_at": "2026-12-23 18:00:25"
-    }
-  ],
+  "airdrops": [],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 25194
+      "count": 46496
     },
     {
       "key": "yesterday",
@@ -59,24 +18,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "325094747.41488",
-      "trades": 4624343,
-      "avgBuyAmount": "70.3"
+      "buyQuoteVolume": "599929833.00029",
+      "trades": 8362475,
+      "avgBuyAmount": "71.74"
     },
     {
       "symbol": "DGAI",
-      "buyQuoteVolume": "1132688.2162246",
-      "trades": 6120,
-      "avgBuyAmount": "185.08"
+      "buyQuoteVolume": "1685954.3712713",
+      "trades": 9240,
+      "avgBuyAmount": "182.46"
     },
     {
       "symbol": "O",
-      "buyQuoteVolume": "243506.67208437",
-      "trades": 5129,
-      "avgBuyAmount": "47.48"
+      "buyQuoteVolume": "889990.65691821",
+      "trades": 19465,
+      "avgBuyAmount": "45.72"
     }
   ],
-  "bnb_price_usd": 462.63,
-  "bnb_price_ts": 1798104623,
+  "bnb_price_usd": 468.89,
+  "bnb_price_ts": 1798131022,
   "bnb_price_source": "coingecko"
 }
