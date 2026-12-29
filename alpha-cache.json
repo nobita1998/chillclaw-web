@@ -44,7 +44,7 @@
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 31189
+      "count": 48050
     },
     {
       "key": "yesterday",
@@ -59,24 +59,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "403462714.46828",
-      "trades": 5738809,
-      "avgBuyAmount": "70.3"
+      "buyQuoteVolume": "618851193.07655",
+      "trades": 9281142,
+      "avgBuyAmount": "66.68"
     },
     {
       "symbol": "MAGMA",
-      "buyQuoteVolume": "1581363.8587974",
-      "trades": 22106,
-      "avgBuyAmount": "71.54"
+      "buyQuoteVolume": "10924217.523313",
+      "trades": 118270,
+      "avgBuyAmount": "92.37"
     },
     {
       "symbol": "DGAI",
-      "buyQuoteVolume": "280305.77297828",
-      "trades": 1337,
-      "avgBuyAmount": "209.65"
+      "buyQuoteVolume": "931466.40699439",
+      "trades": 4082,
+      "avgBuyAmount": "228.19"
     }
   ],
-  "bnb_price_usd": 458.84,
-  "bnb_price_ts": 1798543223,
+  "bnb_price_usd": 456.54,
+  "bnb_price_ts": 1798570523,
   "bnb_price_source": "coingecko"
 }
