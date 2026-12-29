@@ -1,9 +1,50 @@
 {
-  "airdrops": [],
+  "airdrops": [
+    {
+      "id": "warning_6b338237b490b4.42876989",
+      "token": "COAI",
+      "name": "COAI",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "type": "grab",
+      "phase": 1,
+      "status": "announced",
+      "timestamp": 1798537783,
+      "points": "245",
+      "amount": "194",
+      "total_amount": "2257966",
+      "contract_address": "0x0a8d6c86e1bce73fe4d0bd531e1a567306836ea5",
+      "chain_id": "56",
+      "has_homonym": false,
+      "box": false,
+      "quota_event_id": "single_quota_6b337da70fe184.16666018",
+      "quota_total_shares": "11600",
+      "quota_remainder": "7566",
+      "quota_inference_engine": "php-intdiv-v1",
+      "quota_amount_source": "official_announcement",
+      "quota_inferred_at": "2026-12-29 17:49:43",
+      "quota_tx_hash": "0xb2000db73000c9c6514b5de9fe8bc9352b99e262326808b1e6501218d6c3694d",
+      "quota_unit_price_usd": 0.1531,
+      "quota_unit_price_source": "46db_transfer_monitor_push",
+      "quota_common_value_usd": 29.701400000000003,
+      "quota_auto_confirm_value_matched": true,
+      "quota_auto_confirm_evaluated_at": "2026-12-29 17:49:43",
+      "system_timestamp": 1798538437,
+      "completed": true,
+      "confirmed_at": "2026-12-29 17:49:43",
+      "confirm_source": "46db_total_div_telegram_quota_value_match",
+      "created_timestamp": 1798537783,
+      "updated_timestamp": 1798538437,
+      "language": "en",
+      "completion_source": "telegram_airdrop_ended_reminder",
+      "completion_received_at": "2026-12-29 18:00:37",
+      "claim_ended_at": "2026-12-29 18:00:34"
+    }
+  ],
   "alpha_checkins": [
     {
       "key": "today",
-      "count": 7980
+      "count": 31189
     },
     {
       "key": "yesterday",
@@ -18,24 +59,24 @@
   "top3_tokens": [
     {
       "symbol": "STRN",
-      "buyQuoteVolume": "103155537.13203",
-      "trades": 1653359,
-      "avgBuyAmount": "62.39"
+      "buyQuoteVolume": "403462714.46828",
+      "trades": 5738809,
+      "avgBuyAmount": "70.3"
     },
     {
       "symbol": "MAGMA",
-      "buyQuoteVolume": "451220.56733924",
-      "trades": 5757,
-      "avgBuyAmount": "78.38"
+      "buyQuoteVolume": "1581363.8587974",
+      "trades": 22106,
+      "avgBuyAmount": "71.54"
     },
     {
       "symbol": "DGAI",
-      "buyQuoteVolume": "122089.05443154",
-      "trades": 502,
-      "avgBuyAmount": "243.21"
+      "buyQuoteVolume": "280305.77297828",
+      "trades": 1337,
+      "avgBuyAmount": "209.65"
     }
   ],
-  "bnb_price_usd": 462.64,
-  "bnb_price_ts": 1798514422,
+  "bnb_price_usd": 458.84,
+  "bnb_price_ts": 1798543223,
   "bnb_price_source": "coingecko"
 }
